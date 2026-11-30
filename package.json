@@ -1,0 +1,39 @@
+{
+  "name": "ifta-fuel-tax-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI & library for 4Q 2026 IFTA quarterly fuel tax returns (all 58 US/Canada jurisdictions, KY/IN/VA non-offsettable surcharges, FX & km/L conversions), ELD/fuel-card audit checks, and net-of-tax fuel-stop pricing.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./jurisdictions": "./src/jurisdictions.mjs"
+  },
+  "bin": {
+    "ifta-fuel-tax": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "ifta",
+    "fuel-tax",
+    "trucking",
+    "logistics",
+    "fleet-management",
+    "eld",
+    "diesel",
+    "transportation",
+    "nodejs",
+    "cli"
+  ],
+  "author": "hanzili",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "homepage": "https://ifta.hanzilla.co",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hanzili/ifta-fuel-tax-cli.git"
+  }
+}

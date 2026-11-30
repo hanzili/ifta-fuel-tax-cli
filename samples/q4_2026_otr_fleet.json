@@ -1,0 +1,28 @@
+{
+  "profile": {
+    "carrierName": "Heartland Linehaul Logistics LLC",
+    "baseJurisdiction": "OH",
+    "iftaAccountNumber": "OH-34982104",
+    "usdotNumber": "3841290",
+    "quarter": "4Q 2026",
+    "fuelType": "diesel",
+    "roundingMode": "whole",
+    "nonIftaMiles": 0,
+    "nonIftaGallons": 0,
+    "monthsLate": 0
+  },
+  "rows": [
+    { "code": "OH", "totalMiles": 4820, "exemptMiles": 0, "taxPaidGallons": 810 },
+    { "code": "IN", "totalMiles": 3460, "exemptMiles": 0, "taxPaidGallons": 420 },
+    { "code": "KY", "totalMiles": 2940, "exemptMiles": 0, "taxPaidGallons": 390 },
+    { "code": "IL", "totalMiles": 2680, "exemptMiles": 0, "taxPaidGallons": 485 },
+    { "code": "MI", "totalMiles": 2150, "exemptMiles": 0, "taxPaidGallons": 340 },
+    { "code": "PA", "totalMiles": 2490, "exemptMiles": 0, "taxPaidGallons": 455 },
+    { "code": "TN", "totalMiles": 2310, "exemptMiles": 0, "taxPaidGallons": 315 },
+    { "code": "GA", "totalMiles": 2190, "exemptMiles": 0, "taxPaidGallons": 280 },
+    { "code": "NC", "totalMiles": 1640, "exemptMiles": 0, "taxPaidGallons": 225 },
+    { "code": "VA", "totalMiles": 1420, "exemptMiles": 0, "taxPaidGallons": 150 },
+    { "code": "MO", "totalMiles": 1210, "exemptMiles": 0, "taxPaidGallons": 134 },
+    { "code": "ON", "totalMiles": 1140, "exemptMiles": 0, "taxPaidGallons": 155 }
+  ]
+}
